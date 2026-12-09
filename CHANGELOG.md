@@ -1,6 +1,10 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## [3.7.1] - 2026-12-09
+### Changed
+- DAVAMS-1066: Rebrand Billink logo
+
 ## [3.7.0] - 2026-08-27
 ### Added
 - PLGSHPS6-419: Add returnless support
